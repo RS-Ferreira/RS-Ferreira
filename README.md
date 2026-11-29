@@ -21,7 +21,7 @@ Pós-graduando em **Defensive Cyber Security / Blue Team Operations (FIAP)** | G
 
 ### Projetos & Labs em Construção
 - **[soc-lab-scripts](https://github.com/RS-Ferreira/soc-lab-scripts):** Scripts em Bash e PowerShell para triagem rápida de endpoints e coleta de logs de autenticação.
-- **Python-log-sentinel** *(em desenvolvimento — entrega prevista: Dez/2026)*: Analisador de logs e mini-SIEM em Python com regras de detecção mapeadas ao MITRE ATT&CK.
+- **python-log-sentinel** *(em desenvolvimento — entrega prevista: Dez/2026)*: Analisador de logs e mini-SIEM em Python com regras de detecção mapeadas ao MITRE ATT&CK.
 
 ### Contato
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ronaldosf)
